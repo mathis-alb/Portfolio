@@ -60,9 +60,30 @@
                 </div>
             </div>
         </section>
-        <section class="bg-blue-500 text-2xl text-center font-bold" id="tmp"> 
-            <div>
-                <p> Ajout de l'effet banderole avec les différents skills maitrisés</p>
+        <section id="tmp" aria-label="Technologies maîtrisées" class="border-y border-slate-600 bg-slate-950 overflow-hidden py-4">
+            <div class="flex w-max animate-marquee motion-reduce:animate-none">
+
+                <!-- Liste 1 -->
+                <ul class="flex shrink-0 min-w-full items-center justify-around font-mono text-sm uppercase tracking-[0.2em] text-slate-600">
+                    <li class="flex items-center after:mx-5 italic">React</li>
+                    <li class="flex items-center after:mx-5 italic">Vite</li>
+                    <li class="flex items-center after:mx-5 italic">JavaScript</li>
+                    <li class="flex items-center after:mx-5 italic">Tailwind CSS</li>
+                    <li class="flex items-center after:mx-5 italic">HTML</li>
+                    <li class="flex items-center after:mx-5 italic">Git</li>
+                    <li class="flex items-center after:mx-5 italic">GitHub</li>
+                </ul>
+
+                <!-- Liste 2 : copie identique, cachée aux lecteurs d'écran -->
+                <ul aria-hidden="true" class="flex shrink-0 min-w-full items-center justify-around font-mono text-sm uppercase tracking-[0.2em] text-slate-400">
+                    <li class="flex items-center after:content-['·'] after:mx-5">React</li>
+                    <li class="flex items-center after:content-['·'] after:mx-5">Vite</li>
+                    <li class="flex items-center after:content-['·'] after:mx-5">JavaScript</li>
+                    <li class="flex items-center after:content-['·'] after:mx-5">Tailwind CSS</li>
+                    <li class="flex items-center after:content-['·'] after:mx-5">HTML</li>
+                    <li class="flex items-center after:content-['·'] after:mx-5">Git</li>
+                    <li class="flex items-center after:content-['·'] after:mx-5">GitHub</li>
+                </ul>
             </div>
         </section>
 
