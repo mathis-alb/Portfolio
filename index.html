@@ -39,31 +39,40 @@
         <section id="hero" class="min-h-screen flex items-center justify-center pt-20 px-6">
             <div id="hero-wrapper" class="max-w-7xl w-full mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
                 <div id="hero-text-content" class="flex flex-col items-start">
-                    <span id="hero-greeting" class="text-blue-400 font-semibold mb-3 tracking-wide">Bonjour, je m'appelle</span>
-                    <h1 id="hero-main-title" class="text-4xl md:text-6xl font-extrabold tracking-tight text-white mb-4">Mathis Abrun</h1>
-                    <h2 id="hero-subtitle" class="text-xl md:text-2xl font-medium text-slate-400 mb-6">Développeur Web Full Stack Junior</h2>
-                    <p id="hero-description" class="text-slate-400 text-lg max-w-lg mb-8 leading-relaxed">Je conçois des applications web modernes, performantes et accessibles avec une attention particulière portée à l'expérience utilisateur.</p>
+                    <h1 id="hero-main-title" class="text-6xl sm:text-7xl lg:text-8xl font-extrabold tracking-tighter leading-[0.95] text-white mb-6">
+                        <span class="block">Mathis</span>
+                        <span class="block text-blue-400">Albrun</span>
+                    </h1>
+                    <p id="hero-subtitle" class="text-xl md:text-2xl font-medium text-slate-300 mb-6">Développeur Web Full Stack Junior</p>
+                    <p id="hero-description" class="text-slate-400 text-lg max-w-xl mb-10 leading-relaxed">Je conçois des applications web modernes, performantes et accessibles, avec une attention particulière portée à l'expérience utilisateur et à l'éco-conception.</p>
                     <div id="hero-cta-container" class="flex flex-wrap gap-4">
-                        <a href="#projects" id="hero-cta-projects" class="bg-blue-600 hover:bg-blue-500 text-white font-medium px-6 py-3 rounded-xl transition-all shadow-lg shadow-blue-600/20">Voir mes projets</a>
-                        <a href="#contact" id="hero-cta-contact" class="bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 font-medium px-6 py-3 rounded-xl transition-all">Me contacter</a>
+                        <a href="#projects" id="hero-cta-projects" class="bg-blue-600 hover:bg-blue-500 text-white font-medium px-7 py-3.5 rounded-xl transition-all shadow-lg shadow-blue-600/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400">Voir mes projets</a>
+                        <a href="#contact" id="hero-cta-contact" class="bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 font-medium px-7 py-3.5 rounded-xl transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400">Me contacter</a>
                     </div>
                 </div>
-                <div id="hero-image-container" class="flex justify-center">
-                    <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-2xl bg-gradient-to-tr from-blue-600 to-indigo-500 p-1 shadow-2xl">
-                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&auto=format&fit=crop&q=60" alt="Photo de profil" id="hero-avatar" class="w-full h-full object-cover rounded-2xl bg-slate-900">
+                <div id="hero-image-container" class="flex justify-center md:justify-end">
+                    <div class="relative w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 rounded-2xl bg-gradient-to-tr from-blue-600 to-indigo-500 p-1 shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&auto=format&fit=crop&q=60" alt="Portrait de Mathis Albrun" id="hero-avatar" width="500" height="500" class="w-full h-full object-cover rounded-2xl bg-slate-900">
                     </div>
                 </div>
             </div>
         </section>
+        <section class="bg-blue-500 text-2xl text-center font-bold" id="tmp"> 
+            <div>
+                <p> Ajout de l'effet banderole avec les différents skills maitrisés</p>
+            </div>
+        </section>
 
         <!-- Section À propos -->
-        <section id="about" class="py-24 px-6 bg-slate-900/50 border-t border-slate-900">
+        <section id="about" class="py-24 px-6 bg-slate-900/50 border-t border-slate-600">
             <div id="about-container" class="max-w-7xl mx-auto">
-                <h2 id="about-title" class="text-3xl font-bold tracking-tight text-white mb-12 text-center">À propos de moi</h2>
+                <h2 id="about-title" class="text-3xl font-bold tracking-tight text-white mb-12 text-center">Qui suis-je ?</h2>
                 <div id="about-content-grid" class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
                     <div id="about-text-box" class="space-y-4 text-slate-300 leading-relaxed text-lg">
-                        <p id="about-paragraph-1">Passionné par le code et les nouvelles technologies, j'ai développé une solide expertise dans la création d'interfaces web dynamiques et intuitives.</p>
-                        <p id="about-paragraph-2">Toujours en veille technologique, j'aime relever des défis techniques complexes pour transformer des idées créatives en solutions logicielles fluides et robustes.</p>
+                        <p id="about-paragraph-1">Passionné par le développement informatique et par les nouvelles technologies, 
+                            je cherche aujourd'hui à me spécialiser pour devenir développeur Full Stack</p>
+                        <p id="about-paragraph-2">Attentif aux nouvelles opportunités, je souhaite approfondir mes connaissances et mes compétences techniques en relevant des défis complexes, en transformant 
+                            des idées créatives en solutions logicielles fluides et robustes.</p>
                     </div>
                     <div id="about-stats-box" class="grid grid-cols-2 gap-6">
                         <div id="stat-item-1" class="bg-slate-900 border border-slate-800 p-6 rounded-2xl text-center">
@@ -145,8 +154,8 @@
                 
                 <form id="contact-form" class="bg-slate-900 border border-slate-800 p-8 rounded-2xl space-y-6">
                     <div id="form-group-name" class="space-y-2">
-                        <label for="input-name" id="label-name" class="block text-sm font-medium text-slate-300">Mathis Albrun</label>
-                        <input type="text" id="input-name" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-slate-100 focus:outline-none focus:border-blue-500 transition-colors" placeholder="John Doe" required>
+                        <label for="input-name" id="label-name" class="block text-sm font-medium text-slate-300">Votre nom</label>
+                        <input type="text" id="input-name" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-slate-100 focus:outline-none focus:border-blue-500 transition-colors" placeholder="Votre nom" required>
                     </div>
 
                     <div id="form-group-email" class="space-y-2">
