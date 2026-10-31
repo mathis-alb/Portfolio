@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathis Albrun - Développeur WEB</title>
+    <!-- Lien vers votre fichier CSS compilé par Tailwind -->
+    <link rel="stylesheet" href="./src/style.css">
+</head>
+<body id="main-body" class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-blue-500 selection:text-white">
+
+    <!-- En-tête / Navigation -->
+    <header id="main-header" class="fixed top-0 left-0 w-full z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800">
+        <div id="nav-container" class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#hero" id="logo-link" class="text-xl font-bold tracking-tight text-blue-400 hover:text-blue-300 transition-colors">MonLogo<span class="text-white">.</span></a>
+            
+            <nav id="navbar" class="hidden md:block">
+                <ul id="nav-list" class="flex items-center gap-8 text-sm font-medium text-slate-300">
+                    <li><a href="#about" id="nav-about-link" class="hover:text-blue-400 transition-colors">À propos</a></li>
+                    <li><a href="#skills" id="nav-skills-link" class="hover:text-blue-400 transition-colors">Compétences</a></li>
+                    <li><a href="#projects" id="nav-projects-link" class="hover:text-blue-400 transition-colors">Projets</a></li>
+                    <li><a href="#contact" id="nav-contact-link" class="hover:text-blue-400 transition-colors">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Bouton menu mobile (géré en JS) -->
+            <button id="mobile-menu-button" class="md:hidden flex flex-col justify-center items-center w-10 h-10 rounded-lg bg-slate-800 text-slate-200 hover:bg-slate-700 focus:outline-none">
+                <span class="w-5 h-0.5 bg-current mb-1 transition-all" id="menu-icon-bar-1"></span>
+                <span class="w-5 h-0.5 bg-current mb-1 transition-all" id="menu-icon-bar-2"></span>
+                <span class="w-5 h-0.5 bg-current transition-all" id="menu-icon-bar-3"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Contenu Principal -->
+    <main id="main-content" class="overflow-hidden">
+
+        <!-- Section Hero -->
+        <section id="hero" class="min-h-screen flex items-center justify-center pt-20 px-6">
+            <div id="hero-wrapper" class="max-w-7xl w-full mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div id="hero-text-content" class="flex flex-col items-start">
+                    <span id="hero-greeting" class="text-blue-400 font-semibold mb-3 tracking-wide">Bonjour, je m'appelle</span>
+                    <h1 id="hero-main-title" class="text-4xl md:text-6xl font-extrabold tracking-tight text-white mb-4">Mathis Abrun</h1>
+                    <h2 id="hero-subtitle" class="text-xl md:text-2xl font-medium text-slate-400 mb-6">Développeur Web Full Stack Junior</h2>
+                    <p id="hero-description" class="text-slate-400 text-lg max-w-lg mb-8 leading-relaxed">Je conçois des applications web modernes, performantes et accessibles avec une attention particulière portée à l'expérience utilisateur.</p>
+                    <div id="hero-cta-container" class="flex flex-wrap gap-4">
+                        <a href="#projects" id="hero-cta-projects" class="bg-blue-600 hover:bg-blue-500 text-white font-medium px-6 py-3 rounded-xl transition-all shadow-lg shadow-blue-600/20">Voir mes projets</a>
+                        <a href="#contact" id="hero-cta-contact" class="bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 font-medium px-6 py-3 rounded-xl transition-all">Me contacter</a>
+                    </div>
+                </div>
+                <div id="hero-image-container" class="flex justify-center">
+                    <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-2xl bg-gradient-to-tr from-blue-600 to-indigo-500 p-1 shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&auto=format&fit=crop&q=60" alt="Photo de profil" id="hero-avatar" class="w-full h-full object-cover rounded-2xl bg-slate-900">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section À propos -->
+        <section id="about" class="py-24 px-6 bg-slate-900/50 border-t border-slate-900">
+            <div id="about-container" class="max-w-7xl mx-auto">
+                <h2 id="about-title" class="text-3xl font-bold tracking-tight text-white mb-12 text-center">À propos de moi</h2>
+                <div id="about-content-grid" class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <div id="about-text-box" class="space-y-4 text-slate-300 leading-relaxed text-lg">
+                        <p id="about-paragraph-1">Passionné par le code et les nouvelles technologies, j'ai développé une solide expertise dans la création d'interfaces web dynamiques et intuitives.</p>
+                        <p id="about-paragraph-2">Toujours en veille technologique, j'aime relever des défis techniques complexes pour transformer des idées créatives en solutions logicielles fluides et robustes.</p>
+                    </div>
+                    <div id="about-stats-box" class="grid grid-cols-2 gap-6">
+                        <div id="stat-item-1" class="bg-slate-900 border border-slate-800 p-6 rounded-2xl text-center">
+                            <span id="stat-number-projects" class="block text-3xl font-extrabold text-blue-400 mb-1">+10</span>
+                            <span id="stat-label-projects" class="text-sm text-slate-400 font-medium">Projets réalisés</span>
+                        </div>
+                        <div id="stat-item-2" class="bg-slate-900 border border-slate-800 p-6 rounded-2xl text-center">
+                            <span id="stat-number-experience" class="block text-3xl font-extrabold text-blue-400 mb-1">2 ans</span>
+                            <span id="stat-label-experience" class="text-sm text-slate-400 font-medium">D'expérience</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Compétences -->
+        <section id="skills" class="py-24 px-6">
+            <div id="skills-container" class="max-w-7xl mx-auto">
+                <h2 id="skills-title" class="text-3xl font-bold tracking-tight text-white mb-12 text-center">Mes Compétences</h2>
+                <div id="skills-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6">
+                    <!-- Carte de compétence 1 -->
+                    <div id="skill-card-react" class="bg-slate-900 border border-slate-800 p-6 rounded-2xl text-center hover:border-blue-500/50 transition-all group">
+                        <h3 id="skill-name-react" class="font-semibold text-white group-hover:text-blue-400 transition-colors mb-1">React / Vite</h3>
+                        <p id="skill-level-react" class="text-xs text-slate-400">Avancé</p>
+                    </div>
+                    <!-- Carte de compétence 2 -->
+                    <div id="skill-card-tailwind" class="bg-slate-900 border border-slate-800 p-6 rounded-2xl text-center hover:border-blue-500/50 transition-all group">
+                        <h3 id="skill-name-tailwind" class="font-semibold text-white group-hover:text-blue-400 transition-colors mb-1">Tailwind CSS</h3>
+                        <p id="skill-level-tailwind" class="text-xs text-slate-400">Avancé</p>
+                    </div>
+                    <!-- Carte de compétence 3 -->
+                    <div id="skill-card-js" class="bg-slate-900 border border-slate-800 p-6 rounded-2xl text-center hover:border-blue-500/50 transition-all group">
+                        <h3 id="skill-name-js" class="font-semibold text-white group-hover:text-blue-400 transition-colors mb-1">JavaScript (ES6+)</h3>
+                        <p id="skill-level-js" class="text-xs text-slate-400">Intermédiaire</p>
+                    </div>
+                    <!-- Carte de compétence 4 -->
+                    <div id="skill-card-git" class="bg-slate-900 border border-slate-800 p-6 rounded-2xl text-center hover:border-blue-500/50 transition-all group">
+                        <h3 id="skill-name-git" class="font-semibold text-white group-hover:text-blue-400 transition-colors mb-1">Git & GitHub</h3>
+                        <p id="skill-level-git" class="text-xs text-slate-400">Intermédiaire</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Projets -->
+        <section id="projects" class="py-24 px-6 bg-slate-900/50 border-t border-slate-900">
+            <div id="projects-container" class="max-w-7xl mx-auto">
+                <h2 id="projects-title" class="text-3xl font-bold tracking-tight text-white mb-12 text-center">Mes Projets Récents</h2>
+                <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Projet 1 -->
+                    <article id="project-card-1" class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden hover:border-slate-700 transition-all flex flex-col">
+                        <div class="h-48 overflow-hidden bg-slate-800">
+                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&auto=format&fit=crop&q=60" alt="Aperçu du projet 1" id="project-img-1" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div id="project-content-1" class="p-6 flex flex-col flex-grow">
+                            <h3 id="project-title-1" class="text-xl font-bold text-white mb-2">Nom du Projet 1</h3>
+                            <p id="project-desc-1" class="text-slate-400 text-sm mb-4 flex-grow">Description courte du projet mettant en avant les fonctionnalités clés et les problématiques techniques résolues.</p>
+                            <div id="project-tags-1" class="flex flex-wrap gap-2 mb-6">
+                                <span id="project-tag-1-1" class="text-xs bg-blue-500/10 text-blue-400 border border-blue-500/20 px-2.5 py-1 rounded-md font-medium">React</span>
+                                <span id="project-tag-1-2" class="text-xs bg-blue-500/10 text-blue-400 border border-blue-500/20 px-2.5 py-1 rounded-md font-medium">Tailwind</span>
+                            </div>
+                            <div id="project-links-1" class="flex items-center gap-4 text-sm font-medium">
+                                <a href="#" id="project-github-1" class="text-slate-300 hover:text-white transition-colors">Code Source</a>
+                                <a href="#" id="project-demo-1" class="text-blue-400 hover:text-blue-300 transition-colors ml-auto">Live Demo &rarr;</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact" class="py-24 px-6">
+            <div id="contact-container" class="max-w-3xl mx-auto">
+                <h2 id="contact-title" class="text-3xl font-bold tracking-tight text-white mb-3 text-center">Me Contacter</h2>
+                <p id="contact-subtitle" class="text-slate-400 text-center mb-12">Un projet, une question ou une opportunité ? N'hésitez pas à m'écrire !</p>
+                
+                <form id="contact-form" class="bg-slate-900 border border-slate-800 p-8 rounded-2xl space-y-6">
+                    <div id="form-group-name" class="space-y-2">
+                        <label for="input-name" id="label-name" class="block text-sm font-medium text-slate-300">Mathis Albrun</label>
+                        <input type="text" id="input-name" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-slate-100 focus:outline-none focus:border-blue-500 transition-colors" placeholder="John Doe" required>
+                    </div>
+
+                    <div id="form-group-email" class="space-y-2">
+                        <label for="input-email" id="label-email" class="block text-sm font-medium text-slate-300">Votre email</label>
+                        <input type="email" id="input-email" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-slate-100 focus:outline-none focus:border-blue-500 transition-colors" placeholder="john@example.com" required>
+                    </div>
+
+                    <div id="form-group-message" class="space-y-2">
+                        <label for="textarea-message" id="label-message" class="block text-sm font-medium text-slate-300">Votre message</label>
+                        <textarea id="textarea-message" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-slate-100 focus:outline-none focus:border-blue-500 transition-colors resize-none" rows="5" placeholder="Bonjour, je souhaite vous contacter pour..." required></textarea>
+                    </div>
+
+                    <button type="submit" id="form-submit-button" class="w-full bg-blue-600 hover:bg-blue-500 text-white font-medium py-3.5 rounded-xl transition-all shadow-lg shadow-blue-600/20">Envoyer le message</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="main-footer" class="border-t border-slate-900 bg-slate-950 py-12 px-6">
+        <div id="footer-container" class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+            <p id="footer-copyright" class="text-sm text-slate-500">© 2026. Mathis Albrun. Tous droits réservés.</p>
+            <div id="footer-socials" class="flex items-center gap-6 text-sm font-medium text-slate-400">
+                <a href="https://github.com" id="social-github" class="hover:text-blue-400 transition-colors">GitHub</a>
+                <a href="https://linkedin.com" id="social-linkedin" class="hover:text-blue-400 transition-colors">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script principal JS -->
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
