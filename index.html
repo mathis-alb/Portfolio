@@ -120,9 +120,6 @@
                     <div id="stat-item-2" class="flex flex-col justify-between gap-8 rounded-3xl border border-slate-800 bg-slate-900 p-6 hover:border-blue-500/50 transition-colors">
                         <span id="stat-number-experience" class="text-4xl md:text-5xl font-extrabold tracking-tight text-blue-400">3 ans</span>
                         <span id="stat-label-experience" class="text-sm font-medium text-slate-400">D'expérience technique académique</span>
-                        <button type="button" id="stat-skills-button" aria-haspopup="dialog" aria-label="Voir toutes mes compétences" class="flex size-10 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-900 hover:bg-blue-400 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-                        </button>
                     </div>
 
                     <!-- Card compétences (large, en bas à droite) -->
@@ -139,7 +136,7 @@
                             <div>
                                 <p class="text-3xl font-bold tracking-tight text-white">Langages utilisés</p>
                             </div>
-                            <button type="button" id="stat-skills-button" aria-haspopup="dialog" aria-label="Voir toutes mes compétences" class="flex size-10 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-900 hover:bg-blue-400 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400">
+                            <button type="button" id="stat-skills-button" aria-haspopup="dialog" aria-label="Voir toutes mes compétences" data-modal-open="skills-modal" class="flex size-10 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-900 hover:bg-blue-400 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
                             </button>
                         </div>
@@ -147,6 +144,8 @@
 
                 </div>
             </div>
+
+
             <dialog id="skills-modal" aria-labelledby="skills-modal-title" class="m-auto p-0 w-[calc(100%-2rem)] max-w-2xl rounded-2xl bg-slate-900 text-slate-100 border border-slate-800 shadow-2xl backdrop:bg-black/70 backdrop:backdrop-blur-sm">
                 <div id="skills-modal-content" class="p-6 md:p-8">
                     <div class="flex items-start justify-between gap-4 mb-8">
@@ -154,7 +153,7 @@
                             <h3 id="skills-modal-title" class="text-2xl font-bold tracking-tight text-white">Mes compétences</h3>
                             <p class="mt-1 text-sm text-slate-400">Langages, outils et technologies que j'utilise.</p>
                         </div>
-                        <button type="button" id="skills-modal-close" aria-label="Fermer la fenêtre" class="flex size-10 shrink-0 items-center justify-center rounded-full bg-slate-800 text-slate-200 hover:bg-slate-700 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400">
+                        <button type="button" id="skills-modal-close" aria-label="Fermer la fenêtre" data-modal-close class="flex size-10 shrink-0 items-center justify-center rounded-full bg-slate-800 text-slate-200 hover:bg-slate-700 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="size-4" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
                         </button>
                     </div>
@@ -213,7 +212,7 @@
                         <li class="flex flex-col items-center gap-2 rounded-xl border border-slate-800 bg-slate-950/50 p-4">
                             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" width="48" height="48" loading="lazy" class="size-12">
                             <span class="text-sm text-slate-300">Python</span>
-                            /li>
+                        </li>
                     </ul>
                 </div>
             </dialog>
