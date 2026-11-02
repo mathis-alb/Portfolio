@@ -428,30 +428,83 @@
             </div>
         </section>
 
-        <!-- Section Contact -->
         <section id="contact" class="py-24 px-6">
-            <div id="contact-container" class="max-w-3xl mx-auto">
-                <h2 id="contact-title" class="text-3xl font-bold tracking-tight text-white mb-3 text-center">Me Contacter</h2>
-                <p id="contact-subtitle" class="text-slate-400 text-center mb-12">Un projet, une question ou une opportunité ? N'hésitez pas à m'écrire !</p>
-                
-                <form id="contact-form" class="bg-slate-900 border border-slate-800 p-8 rounded-2xl space-y-6">
-                    <div id="form-group-name" class="space-y-2">
-                        <label for="input-name" id="label-name" class="block text-sm font-medium text-slate-300">Votre nom</label>
-                        <input type="text" id="input-name" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-slate-100 focus:outline-none focus:border-blue-500 transition-colors" placeholder="Votre nom" required>
+            <div id="contact-container" class="max-w-6xl mx-auto">
+                <h2 id="contact-title" class="text-4xl md:text-5xl font-bold tracking-tight text-white mb-10">Me contacter</h2>
+
+                <div id="contact-grid" class="grid gap-5 md:grid-cols-2">
+
+                    <!-- Bloc principal : email professionnel -->
+                    <div id="contact-email-card" class="flex flex-col justify-between bg-slate-900 border border-blue-900/60 rounded-3xl p-8 md:p-10">
+                        <div class="space-y-5 text-lg md:text-xl leading-relaxed text-white">
+                            <p>
+                                C'est ici qu'il faut m'écrire pour toute <span class="text-blue-400">question</span>,
+                                pour des <span class="text-blue-400">recommandations</span> liées à mon travail
+                                ou pour toute information concernant une potentielle <span class="text-blue-400">alternance</span>.
+                            </p>
+                            <p class="text-slate-400 text-base">Je m'efforce de répondre rapidement à chaque message.</p>
+                        </div>
+
+                        <a id="contact-email-link"
+                        href="mailto:ton.email@example.com?subject=Contact%20depuis%20ton%20portfolio"
+                        class="group mt-10 flex items-center justify-between gap-4">
+                            <span class="text-xl sm:text-3xl font-bold text-blue-400 group-hover:text-blue-300 transition-colors break-all">
+                                ton.email@example.com
+                            </span>
+                            <span class="shrink-0 w-12 h-12 flex items-center justify-center rounded-full bg-white text-slate-900 group-hover:bg-blue-400 transition-colors">
+                                <svg class="w-5 h-5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9" />
+                                </svg>
+                            </span>
+                        </a>
                     </div>
 
-                    <div id="form-group-email" class="space-y-2">
-                        <label for="input-email" id="label-email" class="block text-sm font-medium text-slate-300">Votre email</label>
-                        <input type="email" id="input-email" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-slate-100 focus:outline-none focus:border-blue-500 transition-colors" placeholder="john@example.com" required>
-                    </div>
+                    <!-- Colonne de droite : deux blocs empilés -->
+                    <div id="contact-networks" class="grid gap-5 md:grid-rows-2">
 
-                    <div id="form-group-message" class="space-y-2">
-                        <label for="textarea-message" id="label-message" class="block text-sm font-medium text-slate-300">Votre message</label>
-                        <textarea id="textarea-message" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-slate-100 focus:outline-none focus:border-blue-500 transition-colors resize-none" rows="5" placeholder="Bonjour, je souhaite vous contacter pour..." required></textarea>
-                    </div>
+                        <!-- LinkedIn -->
+                        <a id="contact-link-linkedin"
+                        href="https://www.linkedin.com/in/ton-profil"
+                        target="_blank" rel="noopener noreferrer"
+                        class="group flex flex-col justify-between min-h-[200px] bg-slate-900 border border-slate-800 hover:border-blue-500/60 rounded-3xl p-8 transition-colors">
+                            <svg class="w-10 h-10 text-blue-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                            <div class="flex items-end justify-between gap-4">
+                                <div>
+                                    <h3 class="text-2xl font-bold text-white">LinkedIn</h3>
+                                    <p class="text-sm text-slate-400 mt-1">Échanger, développer mon réseau et vérifier mon parcours.</p>
+                                </div>
+                                <span class="shrink-0 w-12 h-12 flex items-center justify-center rounded-full bg-white text-slate-900 group-hover:bg-blue-400 transition-colors">
+                                    <svg class="w-5 h-5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9" />
+                                    </svg>
+                                </span>
+                            </div>
+                        </a>
 
-                    <button type="submit" id="form-submit-button" class="w-full bg-blue-600 hover:bg-blue-500 text-white font-medium py-3.5 rounded-xl transition-all shadow-lg shadow-blue-600/20">Envoyer le message</button>
-                </form>
+                        <!-- GitHub -->
+                        <a id="contact-link-github"
+                        href="https://github.com/ton-pseudo"
+                        target="_blank" rel="noopener noreferrer"
+                        class="group flex flex-col justify-between min-h-[200px] bg-slate-900 border border-slate-800 hover:border-blue-500/60 rounded-3xl p-8 transition-colors">
+                            <svg class="w-10 h-10 text-blue-400" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                            </svg>
+                            <div class="flex items-end justify-between gap-4">
+                                <div>
+                                    <h3 class="text-2xl font-bold text-white">GitHub</h3>
+                                    <p class="text-sm text-slate-400 mt-1">Consulter mes dépôts et mes projets.</p>
+                                </div>
+                                <span class="shrink-0 w-12 h-12 flex items-center justify-center rounded-full bg-white text-slate-900 group-hover:bg-blue-400 transition-colors">
+                                    <svg class="w-5 h-5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9" />
+                                    </svg>
+                                </span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
             </div>
         </section>
 
