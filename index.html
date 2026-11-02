@@ -8,8 +8,8 @@
     <link rel="stylesheet" href="./src/style.css">
 </head>
 <body id="main-body" class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-blue-500 selection:text-white">
-
     <!-- En-tête / Navigation -->
+
     <header id="main-header" class="fixed z-50 top-4 left-4 right-4 md:left-auto md:right-6 rounded-4xl bg-slate-900/80 backdrop-blur-md border border-slate-800 shadow-xl shadow-black/30">
         <div id="nav-container" class="flex flex-wrap md:flex-nowrap items-center justify-between gap-x-3 gap-y-2 px-4 py-2">
 
@@ -34,9 +34,15 @@
 
     <!-- Contenu Principal -->
     <main id="main-content" class="overflow-hidden">
-
         <!-- Section Hero -->
-        <section id="hero" class="min-h-screen flex items-center justify-center pt-20 px-15">
+        <section id="hero" class=" relative min-h-screen flex items-center justify-center pt-20 px-15">
+            <a id="status" href="#contact" class="absolute top-4 left-6 pointer-events-auto hidden md:inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-sm text-emerald-300 hover:bg-emerald-500/20 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-400">
+                <span id="status-dot" class="relative flex w-2.5 h-2.5" aria-hidden="true">
+                    <span class="absolute inset-0 rounded-full bg-emerald-400 opacity-75 animate-ping motion-reduce:animate-none"></span>
+                    <span class="relative w-full h-full rounded-full bg-emerald-400"></span>
+                </span>
+                <span id="status-state">En recherche d'alternance</span>
+            </a>
             <div id="hero-wrapper" class="max-w-7xl w-full mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
                 <div id="hero-text-content" class="flex flex-col items-start">
                     <h1 id="hero-main-title" class="text-6xl sm:text-7xl lg:text-8xl font-extrabold tracking-tighter leading-[0.95] text-white mb-6">
@@ -59,6 +65,7 @@
                 </div>
             </div>
         </section>
+
         <section id="tmp" aria-label="Technologies maîtrisées" class="border-y border-slate-600  bg-slate-900/50 overflow-hidden py-4">
             <div class="flex w-max animate-marquee motion-reduce:animate-none">
 
@@ -524,4 +531,4 @@
     <!-- Script principal JS -->
     <script type="module" src="/src/main.js"></script>
 </body>
-</html>
+</html
