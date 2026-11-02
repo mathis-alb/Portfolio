@@ -18,7 +18,6 @@
             <nav id="navbar" aria-label="Navigation principale" class="hidden md:block w-full md:w-auto order-last md:order-none">
                 <ul id="nav-list" class="flex flex-col md:flex-row md:items-center gap-1 text-base font-medium text-slate-300 pt-2 md:pt-0 border-t border-slate-800 md:border-t-0">
                     <li><a href="#about" id="nav-about-link" class="block px-3 py-2 rounded-lg hover:bg-slate-600 hover:text-blue-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400">À propos</a></li>
-                    <li><a href="#skills" id="nav-skills-link" class="block px-3 py-2 rounded-lg hover:bg-slate-800 hover:text-blue-400 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400">Compétences</a></li>
                     <li><a href="#projects" id="nav-projects-link" class="block px-3 py-2 rounded-lg hover:bg-slate-800 hover:text-blue-400 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400">Projets</a></li>
                     <li><a href="#contact" id="nav-contact-link" class="block px-3 py-2 rounded-lg hover:bg-slate-800 hover:text-blue-400 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400">Contact</a></li>
                 </ul>
@@ -60,7 +59,7 @@
                 </div>
             </div>
         </section>
-        <section id="tmp" aria-label="Technologies maîtrisées" class="border-y border-slate-600 bg-slate-950 overflow-hidden py-4">
+        <section id="tmp" aria-label="Technologies maîtrisées" class="border-y border-slate-600  bg-slate-900/50 overflow-hidden py-4">
             <div class="flex w-max animate-marquee motion-reduce:animate-none">
 
                 <!-- Liste 1 -->
@@ -99,60 +98,121 @@
             </div>
         </section>
 
-        <!-- Section À propos -->
-        <section id="about" class="scroll-mt-24 py-24 px-6 bg-slate-900/50 border-t border-slate-800">
+        <section id="about" class="scroll-mt-24 py-24 px-6 border-t border-slate-800">
             <div id="about-container" class="max-w-6xl mx-auto">
-                <h2 id="about-title" class="text-4xl md:text-5xl font-bold tracking-tight text-white mb-14 mt-2">Qui suis-je ?</h2>
+                <h2 id="about-title" class="text-4xl md:text-5xl font-bold tracking-tight text-white mb-10">Qui suis-je ?</h2>
 
-                <div id="about-content-grid" class="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-16 items-start">
+                <div id="about-content-grid" class="grid grid-cols-2 md:grid-cols-4 gap-4">
 
-                    <div id="about-text-box" class="md:col-span-7 space-y-6 max-w-2xl">
-                        <p id="about-paragraph-1" class="text-xl md:text-2xl font-medium text-white leading-snug">Diplômé d'une licence d'Informatique, j'ai développé une passion pour le développement informatique. Aujourd'hui à la recherche d'une alternance, je souhaite me spécialiser pour devenir développeur <span class="text-blue-400">Full Stack</span>.</p>
-                        <p id="about-paragraph-2" class="text-lg text-slate-400 leading-relaxed">Attentif aux nouvelles opportunités, je souhaite approfondir mes connaissances et mes compétences techniques en relevant des défis complexes, en transformant des idées créatives en solutions logicielles fluides et robustes.</p>
+                    <!-- Card présentation (grande, à gauche) -->
+                    <div id="about-intro-card" class="col-span-2 md:row-span-2 flex flex-col justify-center gap-6 rounded-3xl border border-slate-800 bg-slate-900 p-6 md:p-10 hover:border-blue-500/50 transition-colors">
+                        <p id="about-paragraph-1" class="text-2xl md:text-2xl font-medium tracking-tight text-white leading-snug">Passionné par le développement informatique, je cherche aujourd'hu à me spécialiser pour devenir développeur <span class="text-blue-400">Full Stack</span>.</p>
+                        <p id="about-paragraph-2" class="text-2xl md:text-2xl font-medium tracking-tight text-white leading-snug">Attentif aux nouvelles opportunités, je souhaite approfondir mes <span class="text-blue-400">connaissances</span> et mes <span class="text-blue-400">compétences techniques</span> en relevant des défis complexes, en transformant des idées créatives en solutions logicielles fluides et robustes.</p>
                     </div>
 
-                    <div id="about-stats-box" class="md:col-span-5 grid grid-cols-2 md:grid-cols-1 gap-4">
-                        <div id="stat-item-1" class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-1 bg-slate-900 border border-slate-800 hover:border-blue-500/50 transition-colors p-6 rounded-2xl">
-                            <span id="stat-number-projects" class="text-4xl font-extrabold tracking-tight text-blue-400">+10</span>
-                            <span id="stat-label-projects" class="text-sm text-slate-400 font-medium">Projets réalisés</span>
-                        </div>
-                        <div id="stat-item-2" class="flex flex-col md:flex-row md:items-baseline md:justify-between gap-1 bg-slate-900 border border-slate-800 hover:border-blue-500/50 transition-colors p-6 rounded-2xl">
-                            <span id="stat-number-experience" class="text-4xl font-extrabold tracking-tight text-blue-400">2 ans</span>
-                            <span id="stat-label-experience" class="text-sm text-slate-400 font-medium">D'expérience</span>
+                    <!-- Card projets -->
+                    <div id="stat-item-1" class="flex flex-col justify-between gap-8 rounded-3xl border border-slate-800 bg-slate-900 p-6 hover:border-blue-500/50 transition-colors">
+                        <span id="stat-number-projects" class="text-4xl md:text-5xl font-extrabold tracking-tight text-blue-400">+5</span>
+                        <span id="stat-label-projects" class="text-sm font-medium text-slate-400 ">Projets réalisés</span>
+                    </div>
+
+                    <!-- Card expérience -->
+                    <div id="stat-item-2" class="flex flex-col justify-between gap-8 rounded-3xl border border-slate-800 bg-slate-900 p-6 hover:border-blue-500/50 transition-colors">
+                        <span id="stat-number-experience" class="text-4xl md:text-5xl font-extrabold tracking-tight text-blue-400">3 ans</span>
+                        <span id="stat-label-experience" class="text-sm font-medium text-slate-400">D'expérience technique académique</span>
+                    </div>
+
+                    <!-- Card compétences (large, en bas à droite) -->
+                    <div id="stat-item-skills" class="col-span-2 flex flex-col justify-between gap-8 rounded-3xl border border-slate-800 bg-slate-900 p-6 md:p-8 hover:border-blue-500/50 transition-colors">
+                        <ul id="stat-skills-icons" class="flex flex-wrap justify-center gap-x-5 gap-y-6">
+                            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="36" height="36" loading="lazy" class="size-9"></li>
+                            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="36" height="36" loading="lazy" class="size-9"></li>
+                            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" width="36" height="36" loading="lazy" class="size-9"></li>
+                            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="36" height="36" loading="lazy" class="size-9"></li>
+                            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="36" height="36" loading="lazy" class="size-9"></li>
+                        </ul>
+
+                        <div id="stat-skills-footer" class="flex items-end justify-between">
+                            <div>
+                                <p class="text-3xl font-bold tracking-tight text-white">Langages utilisés</p>
+                            </div>
+                            <button type="button" id="stat-skills-button" aria-haspopup="dialog" aria-label="Voir toutes mes compétences" data-modal-open="skills-modal" class="flex size-10 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-900 hover:bg-blue-400 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                            </button>
                         </div>
                     </div>
 
                 </div>
             </div>
-        </section>
 
-        <!-- Section Compétences -->
-        <section id="skills" class="py-24 px-6">
-            <div id="skills-container" class="max-w-7xl mx-auto">
-                <h2 id="skills-title" class="text-3xl font-bold tracking-tight text-white mb-12 text-center">Mes Compétences</h2>
-                <div id="skills-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6">
-                    <!-- Carte de compétence 1 -->
-                    <div id="skill-card-react" class="bg-slate-900 border border-slate-800 p-6 rounded-2xl text-center hover:border-blue-500/50 transition-all group">
-                        <h3 id="skill-name-react" class="font-semibold text-white group-hover:text-blue-400 transition-colors mb-1">React / Vite</h3>
-                        <p id="skill-level-react" class="text-xs text-slate-400">Avancé</p>
+
+            <dialog id="skills-modal" aria-labelledby="skills-modal-title" class="m-auto p-0 w-[calc(100%-2rem)] max-w-2xl rounded-2xl bg-slate-900 text-slate-100 border border-slate-800 shadow-2xl backdrop:bg-black/70 backdrop:backdrop-blur-sm">
+                <div id="skills-modal-content" class="p-6 md:p-8">
+                    <div class="flex items-start justify-between gap-4 mb-8">
+                        <div>
+                            <h3 id="skills-modal-title" class="text-2xl font-bold tracking-tight text-white">Mes compétences</h3>
+                            <p class="mt-1 text-sm text-slate-400">Langages, outils et technologies que j'utilise.</p>
+                        </div>
+                        <button type="button" id="skills-modal-close" aria-label="Fermer la fenêtre" data-modal-close class="flex size-10 shrink-0 items-center justify-center rounded-full bg-slate-800 text-slate-200 hover:bg-slate-700 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="size-4" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+                        </button>
                     </div>
-                    <!-- Carte de compétence 2 -->
-                    <div id="skill-card-tailwind" class="bg-slate-900 border border-slate-800 p-6 rounded-2xl text-center hover:border-blue-500/50 transition-all group">
-                        <h3 id="skill-name-tailwind" class="font-semibold text-white group-hover:text-blue-400 transition-colors mb-1">Tailwind CSS</h3>
-                        <p id="skill-level-tailwind" class="text-xs text-slate-400">Avancé</p>
-                    </div>
-                    <!-- Carte de compétence 3 -->
-                    <div id="skill-card-js" class="bg-slate-900 border border-slate-800 p-6 rounded-2xl text-center hover:border-blue-500/50 transition-all group">
-                        <h3 id="skill-name-js" class="font-semibold text-white group-hover:text-blue-400 transition-colors mb-1">JavaScript (ES6+)</h3>
-                        <p id="skill-level-js" class="text-xs text-slate-400">Intermédiaire</p>
-                    </div>
-                    <!-- Carte de compétence 4 -->
-                    <div id="skill-card-git" class="bg-slate-900 border border-slate-800 p-6 rounded-2xl text-center hover:border-blue-500/50 transition-all group">
-                        <h3 id="skill-name-git" class="font-semibold text-white group-hover:text-blue-400 transition-colors mb-1">Git & GitHub</h3>
-                        <p id="skill-level-git" class="text-xs text-slate-400">Intermédiaire</p>
-                    </div>
+                    <ul id="skills-modal-list" class="grid grid-cols-3 sm:grid-cols-4 gap-4">
+                        <li class="flex flex-col items-center gap-2 rounded-xl border border-slate-800 bg-slate-950/50 p-4">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="" width="48" height="48" loading="lazy" class="size-12">
+                            <span class="text-sm text-slate-300">React</span>
+                        </li>
+
+                        <li class="flex flex-col items-center gap-2 rounded-xl border border-slate-800 bg-slate-950/50 p-4">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="" width="48" height="48" loading="lazy" class="size-12">
+                            <span class="text-sm text-slate-300">JavaScript</span>
+                        </li>
+                        <li class="flex flex-col items-center gap-2 rounded-xl border border-slate-800 bg-slate-950/50 p-4">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="" width="48" height="48" loading="lazy" class="size-12">
+                            <span class="text-sm text-slate-300">TypeScript</span>
+                        </li>
+                        <li class="flex flex-col items-center gap-2 rounded-xl border border-slate-800 bg-slate-950/50 p-4">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="" width="48" height="48" loading="lazy" class="size-12">
+                            <span class="text-sm text-slate-300">Tailwind CSS</span>
+                        </li>
+                        <li class="flex flex-col items-center gap-2 rounded-xl border border-slate-800 bg-slate-950/50 p-4">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="" width="48" height="48" loading="lazy" class="size-12">
+                            <span class="text-sm text-slate-300">HTML5</span>
+                        </li>
+                        <li class="flex flex-col items-center gap-2 rounded-xl border border-slate-800 bg-slate-950/50 p-4">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="" width="48" height="48" loading="lazy" class="size-12">
+                            <span class="text-sm text-slate-300">Git</span>
+                        </li>
+                        <li class="flex flex-col items-center gap-2 rounded-xl border border-slate-800 bg-slate-950/50 p-4">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="" width="48" height="48" loading="lazy" class="size-12 invert">
+                            <span class="text-sm text-slate-300">GitHub</span>
+                        </li>
+                        <li class="flex flex-col items-center gap-2 rounded-xl border border-slate-800 bg-slate-950/50 p-4">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="" width="48" height="48" loading="lazy" class="size-12">
+                            <span class="text-sm text-slate-300">Figma</span>
+                        </li>
+                        <li class="flex flex-col items-center gap-2 rounded-xl border border-slate-800 bg-slate-950/50 p-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-12 text-sky-400">
+                                <ellipse cx="12" cy="5" rx="8" ry="3"/>
+                                <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/>
+                            </svg>
+                            <span class="text-sm text-slate-300">SQL</span>
+                        </li>
+                        <li class="flex flex-col items-center gap-2 rounded-xl border border-slate-800 bg-slate-950/50 p-4">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="" width="48" height="48" loading="lazy" class="size-12">
+                            <span class="text-sm text-slate-300">PHP</span>
+                        </li>
+                        <li class="flex flex-col items-center gap-2 rounded-xl border border-slate-800 bg-slate-950/50 p-4">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="" width="48" height="48" loading="lazy" class="size-12">
+                            <span class="text-sm text-slate-300">C</span>
+                        </li>
+                        <li class="flex flex-col items-center gap-2 rounded-xl border border-slate-800 bg-slate-950/50 p-4">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" width="48" height="48" loading="lazy" class="size-12">
+                            <span class="text-sm text-slate-300">Python</span>
+                        </li>
+                    </ul>
                 </div>
-            </div>
+            </dialog>
         </section>
 
         <!-- Section Projets -->
@@ -160,25 +220,202 @@
             <div id="projects-container" class="max-w-7xl mx-auto">
                 <h2 id="projects-title" class="text-3xl font-bold tracking-tight text-white mb-12 text-center">Mes Projets Récents</h2>
                 <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    
                     <!-- Projet 1 -->
-                    <article id="project-card-1" class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden hover:border-slate-700 transition-all flex flex-col">
-                        <div class="h-48 overflow-hidden bg-slate-800">
-                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500&auto=format&fit=crop&q=60" alt="Aperçu du projet 1" id="project-img-1" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
-                        </div>
-                        <div id="project-content-1" class="p-6 flex flex-col grow">
-                            <h3 id="project-title-1" class="text-xl font-bold text-white mb-2">Nom du Projet 1</h3>
-                            <p id="project-desc-1" class="text-slate-400 text-sm mb-4 grow">Description courte du projet mettant en avant les fonctionnalités clés et les problématiques techniques résolues.</p>
-                            <div id="project-tags-1" class="flex flex-wrap gap-2 mb-6">
-                                <span id="project-tag-1-1" class="text-xs bg-blue-500/10 text-blue-400 border border-blue-500/20 px-2.5 py-1 rounded-md font-medium">React</span>
-                                <span id="project-tag-1-2" class="text-xs bg-blue-500/10 text-blue-400 border border-blue-500/20 px-2.5 py-1 rounded-md font-medium">Tailwind</span>
+                    <article id="project-card-1" class="group relative flex min-h-96 flex-col justify-end overflow-hidden rounded-3xl border border-slate-800 bg-slate-900 hover:border-blue-500/50 transition-colors">
+                        <!-- Image en fond -->
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&auto=format&fit=crop&q=60" alt="Aperçu du projet 1" id="project-img-1" width="800" height="600" loading="lazy" class="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-105">
+
+                        <!-- Dégradé pour la lisibilité du texte -->
+                        <div aria-hidden="true" class="absolute inset-0 bg-linear-to-t from-slate-950 via-slate-950/70 to-transparent"></div>
+
+                        <!-- Contenu -->
+                        <div id="project-content-1" class="relative flex flex-col gap-4 p-6">
+                            <div id="project-tags-1" class="flex flex-wrap gap-2">
+                                <span id="project-tag-1-2" class="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-slate-100 backdrop-blur-sm">HTML</span>
+                                <span id="project-tag-1-1" class="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-slate-100 backdrop-blur-sm">PHP</span>
+                                <span id="project-tag-1-2" class="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-slate-100 backdrop-blur-sm">JavaScript</span>
+                                
                             </div>
-                            <div id="project-links-1" class="flex items-center gap-4 text-sm font-medium">
-                                <a href="#" id="project-github-1" class="text-slate-300 hover:text-white transition-colors">Code Source</a>
-                                <a href="#" id="project-demo-1" class="text-blue-400 hover:text-blue-300 transition-colors ml-auto">Live Demo &rarr;</a>
+
+                            <div>
+                                <h3 id="project-title-1" class="text-2xl font-bold tracking-tight text-white">Previzen</h3>
+                                <p id="project-desc-1" class="mt-2 text-sm leading-relaxed text-slate-300">Application web de prévision météo. Visiualisation des intempéries sur une semaine dans l'Hexagone.</p>
+                            </div>
+
+                            <div id="project-links-1" class="flex items-center justify-between gap-4 text-sm font-medium">
+                                <a href="https://github.com/mathis-alb/Previzen" id="project-github-1" aria-label="Voir le code source du projet" class="flex items-center gap-3 text-white hover:text-blue-300 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400 rounded-full">
+                                    Code source et documentation
+                                    <span class="flex size-10 items-center justify-center rounded-full bg-slate-100 text-slate-900 group-hover:bg-blue-400 transition-colors">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                                    </span>
+                                </a>
                             </div>
                         </div>
                     </article>
+
+                    <!-- Projet 2 -->
+                    <article id="project-card-2" class="group relative flex min-h-96 flex-col justify-end overflow-hidden rounded-3xl border border-slate-800 bg-slate-900 hover:border-blue-500/50 transition-colors">
+                        <!-- Image en fond -->
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&auto=format&fit=crop&q=60" alt="Aperçu du projet 1" id="project-img-1" width="800" height="600" loading="lazy" class="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-105">
+
+                        <!-- Dégradé pour la lisibilité du texte -->
+                        <div aria-hidden="true" class="absolute inset-0 bg-linear-to-t from-slate-950 via-slate-950/70 to-transparent"></div>
+
+                        <!-- Contenu -->
+                        <div id="project-content-1" class="relative flex flex-col gap-4 p-6">
+                            <div id="project-tags-1" class="flex flex-wrap gap-2">
+                                <span id="project-tag-1-1" class="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-slate-100 backdrop-blur-sm">PHP</span>
+                                <span id="project-tag-1-2" class="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-slate-100 backdrop-blur-sm">SQL</span>
+                                <span id="project-tag-1-2" class="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-slate-100 backdrop-blur-sm">JavaScript</span>
+
+                            </div>
+
+                            <div>
+                                <h3 id="project-title-1" class="text-2xl font-bold tracking-tight text-white">Etudaviz</h3>
+                                <p id="project-desc-1" class="mt-2 text-sm leading-relaxed text-slate-300">Plateforme web d'orientation dans les études supérieures. Recherche de formation et descriptif complet officiel des établissemenents</p>
+                            </div>
+
+                            <div id="project-links-1" class="flex items-center justify-between gap-4 text-sm font-medium">
+                                <a href="https://github.com/mathis-alb/Etudaviz" id="project-github-2" aria-label="Voir le code source du projet" class="flex items-center gap-3 text-white hover:text-blue-300 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400 rounded-full">
+                                    Code source et documentation
+                                    <span class="flex size-10 items-center justify-center rounded-full bg-slate-100 text-slate-900 group-hover:bg-blue-400 transition-colors">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Projet 3 -->
+                    <article id="project-card-3" class="group relative flex min-h-96 flex-col justify-end overflow-hidden rounded-3xl border border-slate-800 bg-slate-900 hover:border-blue-500/50 transition-colors">
+                        <!-- Image en fond -->
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&auto=format&fit=crop&q=60" alt="Aperçu du projet 1" id="project-img-1" width="800" height="600" loading="lazy" class="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-105">
+
+                        <!-- Dégradé pour la lisibilité du texte -->
+                        <div aria-hidden="true" class="absolute inset-0 bg-linear-to-t from-slate-950 via-slate-950/70 to-transparent"></div>
+
+                        <!-- Contenu -->
+                        <div id="project-content-1" class="relative flex flex-col gap-4 p-6">
+                            <div id="project-tags-1" class="flex flex-wrap gap-2">
+                                <span id="project-tag-1-1" class="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-slate-100 backdrop-blur-sm">C</span>
+                                <span id="project-tag-1-2" class="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-slate-100 backdrop-blur-sm">Doxygen</span>
+                                <span id="project-tag-1-2" class="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-slate-100 backdrop-blur-sm">POO</span>
+
+                            </div>
+
+                            <div>
+                                <h3 id="project-title-1" class="text-2xl font-bold tracking-tight text-white">Simulateur d'ordonnacement de processus</h3>
+                                <p id="project-desc-1" class="mt-2 text-sm leading-relaxed text-slate-300">Logiciel CLI/GUI simulant le fonctionnement d'un ordonnanceur de processus. Implémentation des différents algorithmes d'ordonnnacement.</p>
+                            </div>
+
+                            <div id="project-links-1" class="flex items-center justify-between gap-4 text-sm font-medium">
+                                <a href="https://github.com/mathis-alb/Simulateur_ordonnancement" id="project-github-3" aria-label="Voir le code source du projet" class="flex items-center gap-3 text-white hover:text-blue-300 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400 rounded-full">
+                                    Code source et documentation
+                                    <span class="flex size-10 items-center justify-center rounded-full bg-slate-100 text-slate-900 group-hover:bg-blue-400 transition-colors">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Projet 4 -->
+                    <article id="project-card-4" class="group relative flex min-h-96 flex-col justify-end overflow-hidden rounded-3xl border border-slate-800 bg-slate-900 hover:border-blue-500/50 transition-colors">
+                        <!-- Image en fond -->
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&auto=format&fit=crop&q=60" alt="Aperçu du projet 1" id="project-img-1" width="800" height="600" loading="lazy" class="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-105">
+
+                        <!-- Dégradé pour la lisibilité du texte -->
+                        <div aria-hidden="true" class="absolute inset-0 bg-linear-to-t from-slate-950 via-slate-950/70 to-transparent"></div>
+
+                        <!-- Contenu -->
+                        <div id="project-content-1" class="relative flex flex-col gap-4 p-6">
+                            <div id="project-tags-1" class="flex flex-wrap gap-2">
+                                <span id="project-tag-1-1" class="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-slate-100 backdrop-blur-sm">POO</span>
+                                <span id="project-tag-1-2" class="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-slate-100 backdrop-blur-sm">Java</span>
+                                <span id="project-tag-1-2" class="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-slate-100 backdrop-blur-sm">Doxygen</span>
+                                <span id="project-tag-1-2" class="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-slate-100 backdrop-blur-sm">LaTeX</span>
+                            </div>
+
+                            <div>
+                                <h3 id="project-title-4" class="text-2xl font-bold tracking-tight text-white">Adventure</h3>
+                                <p id="project-desc-4" class="mt-2 text-sm leading-relaxed text-slate-300">Jeu RPG solo fantastique en 2D. Evolution de plusieurs niveaux thématisés.</p>
+                            </div>
+
+                            <div id="project-links-1" class="flex items-center justify-between gap-4 text-sm font-medium">
+                                <a href="#" id="project-github-4" aria-label="Voir le code source du projet" class="flex items-center gap-3 text-white hover:text-blue-300 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400 rounded-full">
+                                    Code source et documentation
+                                    <span class="flex size-10 items-center justify-center rounded-full bg-slate-100 text-slate-900 group-hover:bg-blue-400 transition-colors">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Projet 5 -->
+                    <article id="project-card-5" class="group relative flex min-h-96 flex-col justify-end overflow-hidden rounded-3xl border border-slate-800 bg-slate-900 hover:border-blue-500/50 transition-colors">
+                        <!-- Image en fond -->
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&auto=format&fit=crop&q=60" alt="Aperçu du projet 1" id="project-img-1" width="800" height="600" loading="lazy" class="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-105">
+
+                        <!-- Dégradé pour la lisibilité du texte -->
+                        <div aria-hidden="true" class="absolute inset-0 bg-linear-to-t from-slate-950 via-slate-950/70 to-transparent"></div>
+
+                        <!-- Contenu -->
+                        <div id="project-content-1" class="relative flex flex-col gap-4 p-6">
+                            <div id="project-tags-1" class="flex flex-wrap gap-2">
+                                <span id="project-tag-1-1" class="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-slate-100 backdrop-blur-sm">Java</span>
+                                <span id="project-tag-1-2" class="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-slate-100 backdrop-blur-sm">Métadonnées</span>
+                            </div>
+
+                            <div>
+                                <h3 id="project-title-1" class="text-2xl font-bold tracking-tight text-white">Image et Métadonnées</h3>
+                                <p id="project-desc-1" class="mt-2 text-sm leading-relaxed text-slate-300">Logiciel CLI/GUI de gestion d'images en fonction de leurs caractéristiques et de leurs métadonnées.</p>
+                            </div>
+
+                            <div id="project-links-1" class="flex items-center justify-between gap-4 text-sm font-medium">
+                                <a href="https://github.com/mathis-alb/Image_Metadata_Java" id="project-github-5" aria-label="Voir le code source du projet" class="flex items-center gap-3 text-white hover:text-blue-300 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400 rounded-full">
+                                    Code source et documentation
+                                    <span class="flex size-10 items-center justify-center rounded-full bg-slate-100 text-slate-900 group-hover:bg-blue-400 transition-colors">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Projet 6 -->
+                    <article id="project-card-6" class="group relative flex min-h-96 flex-col justify-end overflow-hidden rounded-3xl border border-slate-800 bg-slate-900 hover:border-blue-500/50 transition-colors">
+                        <!-- Image en fond -->
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&auto=format&fit=crop&q=60" alt="Aperçu du projet 1" id="project-img-1" width="800" height="600" loading="lazy" class="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-105">
+
+                        <!-- Dégradé pour la lisibilité du texte -->
+                        <div aria-hidden="true" class="absolute inset-0 bg-linear-to-t from-slate-950 via-slate-950/70 to-transparent"></div>
+
+                        <!-- Contenu -->
+                        <div id="project-content-1" class="relative flex flex-col gap-4 p-6">
+                            <div id="project-tags-1" class="flex flex-wrap gap-2">
+                                <span id="project-tag-1-1" class="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-slate-100 backdrop-blur-sm">C</span>
+                                <span id="project-tag-1-2" class="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-slate-100 backdrop-blur-sm">Langage assembleur</span>
+                                <span id="project-tag-1-2" class="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-slate-100 backdrop-blur-sm">Microcontrôleur</span>
+
+                            </div>
+
+                            <div>
+                                <h3 id="project-title-6" class="text-2xl font-bold tracking-tight text-white">Communication Morse entre deux mricrocontrôleurs</h3>
+                                <p id="project-desc-6" class="mt-2 text-sm leading-relaxed text-slate-300">Elaboration d'un système de communication et de décryptage de code Morse.</p>
+                            </div>
+
+                            <div id="project-links-1" class="flex items-center justify-between gap-4 text-sm font-medium">
+                                <a href="https://github.com/mathis-alb/Communication-Morse-entre-deux-microcontr-leurs" id="project-github-5" aria-label="Voir le code source du projet" class="flex items-center gap-3 text-white hover:text-blue-300 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400 rounded-full">
+                                    Code source et documentation
+                                    <span class="flex size-10 items-center justify-center rounded-full bg-slate-100 text-slate-900 group-hover:bg-blue-400 transition-colors">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
 
                 </div>
             </div>
