@@ -26,5 +26,5 @@ function initModals() {
     });
   });
 }
-
+//test de synchro
 initModals();
